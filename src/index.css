@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #F28C28;
+  --color-on-accent: #1A1C1E;
+  --color-accent-container: #FFEDE3;
+  --color-on-accent-container: #4D2600;
+  --color-success: #1E7E48;
+  --color-on-success: #FFFFFF;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --color-light-primary: #1F3A5F;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EBF1FF;
+  --color-light-on-primary-container: #1F3A5F;
+  --color-light-secondary: #2D476D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D5E3FF;
+  --color-light-on-secondary-container: #001C3B;
+  --color-light-background: #FFFFFF;
+  --color-light-on-background: #1A1C1E;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F8FA;
+  --color-light-surface-container: #F1F0F4;
+  --color-light-surface-container-high: #E9E7EB;
+  --color-light-on-surface: #1A1C1E;
+  --color-light-on-surface-variant: #43474E;
+  --color-light-outline: #74777F;
+  --color-light-outline-variant: #E0E2EB;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-page-margin: 16px;
+  --spacing-section: 24px;
+
+  --font-headline: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --text-headline-lg: 28px;
+  --text-headline-lg--line-height: 34px;
+  --text-headline-lg--letter-spacing: -0.3px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 18px;
+  --text-headline-sm--line-height: 24px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 26px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 16px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 14px;
+  --text-label-md--line-height: 18px;
+  --text-label-md--letter-spacing: 0.1px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 600;
+
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 240ms;
+  --transition-duration-surface-exit: 160ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Línea animada del lector QR */
+@keyframes qr-scan {
+  0%, 100% { top: 8%; }
+  50% { top: 92%; }
+}
+
+.animate-qr-scan {
+  animation: qr-scan 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-qr-scan { animation: none; top: 50%; }
+}
+
+/* Hoja de QR para imprimir */
+@media print {
+  .no-print { display: none !important; }
+  .print-sheet { box-shadow: none !important; max-width: none !important; }
+  .qr-card { break-inside: avoid; }
+}

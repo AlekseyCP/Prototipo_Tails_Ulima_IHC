@@ -1,0 +1,6 @@
+{
+  "name": "TailsUlima",
+  "description": "Mapa de historias universitarias en el campus de la Universidad de Lima: explora anécdotas, ancla puntos y crea rutas colaborativas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
